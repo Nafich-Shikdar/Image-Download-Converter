@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Easy Image Converter (JPG/PNG)",
+  "version": "1.0",
+  "description": "Download any web image directly as JPG or PNG via Right Click.",
+  "permissions": [
+    "contextMenus",
+    "downloads",
+    "offscreen"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "icons": {
+    "16": "icon.png",
+    "48": "icon.png",
+    "128": "icon.png"
+  }
+}
